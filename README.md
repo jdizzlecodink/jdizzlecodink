@@ -7,4 +7,4 @@ SWE
 i like codink
 
 
-![download](https://github.com/user-attachments/assets/e82d5a33-fd6e-4321-afc0-f7e704c121b1)
+<img width="302" height="326" alt="Screenshot 2025-10-11 234718" src="https://github.com/user-attachments/assets/b665b54c-7961-4f82-94f4-356959936c4b" />

@@ -7,5 +7,5 @@ SWE
 i like codink
 
 
-![See U Space Cowboy](https://media.tenor.com/M2GVG0KaRPkAAAAM/cowboy-bebop-cowboy.gif)
 
+<img src="(https://media.tenor.com/M2GVG0KaRPkAAAAM/cowboy-bebop-cowboy.gif)" alt="See U Space Cowboy" width="500" />

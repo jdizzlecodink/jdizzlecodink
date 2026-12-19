@@ -7,7 +7,7 @@
 
 I build across the stack in several languages, with **C# / .NET** as my comfort stack.  
 
-This GitHub is a living timeline of projects I've built and continue tinkering on for fun, and tracking my growth as a full-stack software engineer.
+This GitHub is a living timeline of projects I've built and continue tinkering on for fun, and tracks my growth as a full-stack software engineer.
 
 ---
 

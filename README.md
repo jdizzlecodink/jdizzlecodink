@@ -6,6 +6,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-@jdizzlecodink-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jdizzlecodink)
 
 I build across the stack in several languages, with **C# / .NET** as my comfort stack.  
+
 This GitHub is a living timeline of projects I've built and continue tinkering on for fun, and tracking my growth as a full-stack software engineer.
 
 ---
@@ -42,5 +43,7 @@ This GitHub is a living timeline of projects I've built and continue tinkering o
 ---
 
 Thanks for checking out my page and my personal work.
+
+
 
 <img src="https://media.tenor.com/M2GVG0KaRPkAAAAC/cowboy-bebop-cowboy.gif" alt="See You Space Cowboy" width="100%" height="150px" />

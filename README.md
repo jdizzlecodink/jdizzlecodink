@@ -1,4 +1,4 @@
-# What's up, I'm Justin
+# What's up? I'm Justin
 
 **Software Engineer • Full-Stack Developer**
 

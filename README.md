@@ -43,4 +43,4 @@ This GitHub is a living timeline of projects I've built and continue tinkering o
 
 Thanks for checking out my page and my personal work.
 
-![See You Space Cowboy](https://media.tenor.com/M2GVG0KaRPkAAAAM/cowboy-bebop-cowboy.gif)
+<img src="https://media.tenor.com/M2GVG0KaRPkAAAAC/cowboy-bebop-cowboy.gif" alt="See You Space Cowboy" width="100%" />
